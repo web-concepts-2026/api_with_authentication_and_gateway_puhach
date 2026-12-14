@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Gadget<span>Hub</span></a>
+      <nav class="nav">
+        <a href="#" class="active">Catalog</a>
+        <a href="#">Deals</a>
+        <a href="#">Brands</a>
+        <a href="#">Support</a>
+      </nav>
+      <button type="button" class="wishlist-btn" id="wishlist-btn">
+        ♡ Wishlist <span class="badge" id="wishlist-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="catalog-header">
+      <h1>Catalog</h1>
+      <p id="status" class="status">Showing 3 of 61 products</p>
+    </div>
+
+    <!-- Example markup for one product. Replace these static rows with ones rendered from the API. -->
+    <ul id="products" class="product-list">
+      <li class="product featured">
+        <div class="product-thumb"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <h2 class="product-title">TechPro Laptop Pro</h2>
+            <span class="label label-featured">Featured</span>
+          </div>
+          <p class="product-desc">High-performance laptop with 16GB RAM and 512GB SSD</p>
+          <dl class="product-specs">
+            <div><dt>SKU</dt><dd>TP-LP-001</dd></div>
+            <div><dt>Rating</dt><dd>4.6 / 5 (128)</dd></div>
+            <div><dt>Weight</dt><dd>4.5 kg</dd></div>
+          </dl>
+        </div>
+        <div class="product-side">
+          <p class="price">
+            <span class="sale">$1,199.99</span>
+            <span class="old-price">$1,299.99</span>
+          </p>
+          <p class="stock in-stock">In stock · 25 pcs</p>
+          <button type="button" class="btn btn-primary">Add to wishlist</button>
+        </div>
+      </li>
+
+      <li class="product">
+        <div class="product-thumb"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <h2 class="product-title">EcoTech Solar Panel</h2>
+          </div>
+          <p class="product-desc">Portable 100W solar panel for outdoor use</p>
+          <dl class="product-specs">
+            <div><dt>SKU</dt><dd>ET-SP-001</dd></div>
+            <div><dt>Rating</dt><dd>4.3 / 5 (54)</dd></div>
+            <div><dt>Weight</dt><dd>3.2 kg</dd></div>
+          </dl>
+        </div>
+        <div class="product-side">
+          <p class="price">$249.99</p>
+          <p class="stock in-stock">In stock · 15 pcs</p>
+          <button type="button" class="btn btn-primary">Add to wishlist</button>
+        </div>
+      </li>
+
+      <li class="product low-stock">
+        <div class="product-thumb"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <h2 class="product-title">Wireless Earbuds Mini</h2>
+            <span class="label label-sale">-20%</span>
+          </div>
+          <p class="product-desc">Compact earbuds with 24h battery life</p>
+          <dl class="product-specs">
+            <div><dt>SKU</dt><dd>WE-EM-001</dd></div>
+            <div><dt>Rating</dt><dd>4.1 / 5 (42)</dd></div>
+            <div><dt>Weight</dt><dd>0.1 kg</dd></div>
+          </dl>
+        </div>
+        <div class="product-side">
+          <p class="price">
+            <span class="sale">$39.99</span>
+            <span class="old-price">$49.99</span>
+          </p>
+          <p class="stock low">Low stock · 3 pcs</p>
+          <button type="button" class="btn btn-primary">Add to wishlist</button>
+        </div>
+      </li>
+    </ul>
+
+    <nav class="pagination" id="pagination">
+      <button type="button" class="btn" disabled>Previous</button>
+      <span class="page-info">1 / 6</span>
+      <button type="button" class="btn">Next</button>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GadgetHub · KSE Web Concepts · DOM practice</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
